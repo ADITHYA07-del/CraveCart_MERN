@@ -1,0 +1,55 @@
+[
+  {
+    "id": "50ae28ac-7586-419b-8513-35aca975a692",
+    "customerName": "bhavish",
+    "address": "3009,black 3 , iare collage",
+    "phone": "6281567756",
+    "items": [
+      {
+        "foodId": "f1",
+        "name": "Paneer Tikka Wrap",
+        "price": 159,
+        "quantity": 1,
+        "image": "/images/paneer-wrap.jpg"
+      },
+      {
+        "foodId": "f2",
+        "name": "Classic Veg Burger",
+        "price": 129,
+        "quantity": 1,
+        "image": "/images/burger.jpg"
+      },
+      {
+        "foodId": "f3",
+        "name": "Margherita Pizza",
+        "price": 249,
+        "quantity": 1,
+        "image": "/images/pizza.jpg"
+      },
+      {
+        "foodId": "f4",
+        "name": "Creamy White Pasta",
+        "price": 219,
+        "quantity": 1,
+        "image": "/images/pasta.jpg"
+      },
+      {
+        "foodId": "f5",
+        "name": "Masala Dosa",
+        "price": 99,
+        "quantity": 1,
+        "image": "/images/dosa.jpg"
+      },
+      {
+        "foodId": "f6",
+        "name": "Chocolate Brownie",
+        "price": 89,
+        "quantity": 1,
+        "image": "/images/brownie.jpg"
+      }
+    ],
+    "total": 944,
+    "status": "Delivered",
+    "createdAt": "2026-12-28T04:59:00.663Z"
+  }
+]
