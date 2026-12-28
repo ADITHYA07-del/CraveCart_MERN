@@ -70,3 +70,4 @@ CraveCart_MERN/
 | DELETE | `/api/orders/:id` | Delete an order |
 
 Menu and order data is saved in JSON files. Keep the backend running while using the frontend.
+# CraveCart_MERN
